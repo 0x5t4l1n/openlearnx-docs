@@ -1,0 +1,52 @@
+site_name: OpenLearnX Docs
+site_description: Documentation for OpenLearnX, the open-source learning and assessment platform with adaptive quizzes, sandboxed code execution and NFT certificates.
+site_url: https://openlearnx.w4nn4d13.in/
+repo_url: https://github.com/th30d4y/OpenLearnX
+repo_name: th30d4y/OpenLearnX
+edit_uri: https://github.com/0x5t4l1n/openlearnx-docs/edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      toggle: { icon: material/weather-sunny, name: Switch to light mode }
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      toggle: { icon: material/weather-night, name: Switch to dark mode }
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.instant
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc: { permalink: true }
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.details
+
+nav:
+  - Home: index.md
+  - Overview: overview.md
+  - Getting started:
+      - Local development: getting-started/local-development.md
+      - Docker self-hosting: getting-started/docker.md
+      - Configuration: getting-started/configuration.md
+  - Architecture: architecture.md
+  - API reference: api-reference.md
+  - Security:
+      - Security overview: security/index.md
+      - Published advisories: security/advisories.md
+      - Hardening checklist: security/hardening.md
+      - Reporting a vulnerability: security/reporting.md
+  - Contributing:
+      - How to contribute: contributing/index.md
+      - Development workflow: contributing/workflow.md
+      - CI and checks: contributing/ci.md
