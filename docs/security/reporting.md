@@ -4,12 +4,8 @@ Report security issues privately. Do not open a public issue or pull request for
 
 ## How
 
-- **Email:** w4nn4d133@gmail.com
-- **OpenPGP fingerprint:** `DEBE5591C54E947279C14A6BF53D272DA9ADAF98`
-- **Public key:** <https://keys.openpgp.org/vks/v1/by-fingerprint/DEBE5591C54E947279C14A6BF53D272DA9ADAF98>
+- **Email:** support@w4nn4d13.in
 - **GitHub:** use *Report a vulnerability* on the repository's [Security tab](https://github.com/th30d4y/OpenLearnX/security/advisories/new), if available.
-
-Encrypt with the key above if the report contains exploit details.
 
 ## What to include
 
